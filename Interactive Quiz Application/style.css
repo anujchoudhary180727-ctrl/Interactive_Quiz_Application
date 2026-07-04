@@ -1,0 +1,88 @@
+/* Reset common browser styles and define the app font */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+/* Page background color */
+body {
+    background: #63103d;
+}
+
+/* Main quiz app container styling */
+.app {
+    background: #fff;
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+/* Title style inside the app */
+.app h1 {
+    font-size: 25px;
+    color: #001e4d;
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+/* Quiz content wrapper spacing */
+.quiz {
+    padding: 20px 0;
+}
+
+/* Question heading style */
+.quiz h2 {
+    font-size: 20px;
+    color: #001e4d;
+    font-weight: 600;
+}
+
+/* Answer button default style */
+.btn {
+    background: #fff;
+    color: #222;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid #222;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+/* Hover style for answer buttons when enabled */
+.btn:hover:not([disabled]) {
+    background: #222;
+    color: #fff;
+}
+
+/* Next button style, hidden until an answer is selected */
+#next-btn {
+    background: #001e4d;
+    color: #fff;
+    border: 0;
+    width: 150px;
+    padding: 10px;
+    margin: 20px auto 0;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 4px;
+    display: none;
+}
+
+/* Style for the correct answer after selection */
+.correct {
+    background: #00b894;
+}
+
+/* Style for an incorrect answer after selection */
+.incorrect {
+    background: #d63031;
+}
